@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    align-items: center;
+    min-height: 100vh;
+    background: seashell;
+}
+
+.navbar {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    color: #333; 
+    padding: 12px; 
+}
+
+.navbar .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1px;
+}
+
+.login-container {
+    background: white;
+    padding: 60px;
+    border-radius: 6px;
+    margin: auto 0; 
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #ddd;
+}
+.logo img {
+    height: 56px; 
+    width: 237px;  
+}
+
+h2 { text-align: center;
+    font-size: 20px;}
+
+.subtitle {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+
+.input-box {
+    margin-bottom: 10px;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 40px;
+}
+
+.password-wrapper i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+}
+
+.required {
+    color: red;
+}
+.form-action {
+    text-align: right;
+    margin-top: 5px;
+    font-size: 10px;
+}
+
+.form-action a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.form-action a:hover {
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 8px;
+    background-color: rgb(12, 157, 12);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 8px;
+    background-color: rgb(156, 206, 156);
+    color: rgb(4, 140, 4);
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 10px 0;
+    font-size: 13px;
+    color: #111111;
+    font-weight: 400;
+}
+
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #ddd;
+}
+.divider span{
+    padding: 0 16px;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 8px;
+    background-color: rgb(247, 247, 247);
+    color: #111111;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.google-btn i{
+    color: #488348;
+}
+
+.register-container {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;             
+    width: 500px;          
+    min-height: auto; 
+    padding: 36px 36px 35px 36px; 
+    border-radius: 4px;    
+    border: 1px solid #ddd;
+    margin: 30px auto 30px auto; 
+}
+
+
+
+.register-container .input-box label {
+    font-size: 12px;
+    width: 100%;
+    max-width: 465px; 
+    text-align: left;
+    margin-bottom: 2px;
+
+}
+
+.register-container .input-box input{
+    max-width: 500px;
+    width: 100%;
+    padding: 7px 9px;
+    margin: auto;
+}
+
+
+.register-container .password-wrapper i{
+    font-size: 14px;
+    position: absolute;
+    right: 15px;       
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+    z-index: 5;
+}
+
+.register-container .register-btn {
+    background-color: rgb(12, 157, 12);
+    color: white;
+}
+
+.register-container .login-btn {
+    background-color: rgb(156, 206, 156);
+    color: rgb(12, 157, 12);
+    margin-top: 10px;
+}
+
+.register-container .register-btn,
+.register-container .login-btn,
+.register-container .divider,
+.register-container .google-btn {
+    max-width: 500px; 
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
